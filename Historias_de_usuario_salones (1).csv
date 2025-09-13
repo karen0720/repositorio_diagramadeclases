@@ -1,0 +1,6 @@
+Lista,Título de la Tarjeta,Descripción
+Backlog,HU16 - Reservar Salón,Como usuario, quiero poder reservar un salón para una clase o evento, para asegurar disponibilidad.
+Backlog,HU17 - Ver Disponibilidad,Como usuario, quiero consultar la disponibilidad de los salones para saber cuáles están libres.
+Backlog,HU18 - Cancelar Reserva,Como usuario, quiero cancelar una reserva realizada en un salón para liberar el espacio si ya no lo necesito.
+Backlog,HU19 - Editar Reserva,Como usuario, quiero modificar la hora o fecha de mi reserva para ajustarla a mis necesidades.
+Backlog,HU20 - Ver Ubicación del Salón,Como usuario, quiero visualizar en un mapa o lista la ubicación exacta de los salones para llegar fácilmente.
