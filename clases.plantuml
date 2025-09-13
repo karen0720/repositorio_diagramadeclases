@@ -1,0 +1,57 @@
+@startuml reservas_clases
+
+class Persona {
+    -id: int
+    -nombre: String
+    -correo: String
+    +autenticar(): boolean
+}
+
+class Alumno {
+    +consultarEspacios(): void
+    +hacerReserva(s: Espacio): Reserva
+}
+
+class Profesor {
+    +reservarLaboratorio(s: Espacio): Reserva
+}
+
+class Gestor {
+    +bloquearFecha(motivo: String, fecha: Date): void
+}
+
+class Espacio {
+    -id: int
+    -nombre: String
+    -tipo: String
+    -capacidad: int
+    -recursos: String
+    +estaDisponible(): boolean
+}
+
+class Reserva {
+    -codigo: String
+    -fecha: Date
+    -horaInicio: Time
+    -horaFin: Time
+    -estado: String
+    +confirmar(): void
+    +cancelar(): void
+}
+
+class Aviso {
+    -id: int
+    -detalle: String
+    -fechaEnvio: Date
+    +enviar(p: Persona): void
+}
+
+Persona <|-- Alumno
+Persona <|-- Profesor
+Persona <|-- Gestor
+
+Reserva "*" --> "1" Espacio
+Reserva --> Aviso
+Persona "1" --> "*" Reserva
+
+@enduml

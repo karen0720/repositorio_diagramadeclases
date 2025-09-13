@@ -1,0 +1,27 @@
+@startuml reservas_uso
+left to right direction
+
+actor "Alumno" as alumno
+actor "Profesor" as prof
+actor "Gestor Académico" as gestor
+
+rectangle "Sistema de Reservas" {
+    usecase "Consultar Disponibilidad" as UC1
+    usecase "Apartar Espacio" as UC2
+    usecase "Recibir Aviso de Cambios" as UC3
+    usecase "Bloquear Fecha Académica" as UC4
+    usecase "Validar Correo Institucional" as UC5
+}
+
+alumno --> UC1
+alumno --> UC2
+alumno --> UC3
+
+prof --> UC2
+prof --> UC3
+
+gestor --> UC4
+UC5 <-- alumno
+UC5 <-- prof
+
+@enduml
